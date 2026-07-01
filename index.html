@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Pilli Satyanarayana — Full Stack Developer portfolio showcasing projects, skills, and experience in web development." />
+  <meta name="keywords" content="Pilli Satyanarayana, Full Stack Developer, React, Node.js, Portfolio, Web Developer" />
+  <meta name="author" content="Pilli Satyanarayana" />
+  <meta property="og:title" content="Pilli Satyanarayana | Full Stack Developer" />
+  <meta property="og:description" content="Full Stack Developer passionate about building scalable web applications." />
+  <title>Pilli Satyanarayana | Full Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Animated Background Canvas -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" id="nav-logo-link">
+        <span class="logo-bracket">&lt;</span>PS<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active" id="nav-home">Home</a></li>
+        <li><a href="#about" class="nav-link" id="nav-about">About</a></li>
+        <li><a href="#skills" class="nav-link" id="nav-skills">Skills</a></li>
+        <li><a href="#projects" class="nav-link" id="nav-projects">Projects</a></li>
+        <li><a href="#experience" class="nav-link" id="nav-experience">Experience</a></li>
+        <li><a href="#contact" class="nav-link" id="nav-contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="btn btn-primary nav-cta" id="nav-hire-btn">Hire Me</a>
+      <button class="hamburger" id="hamburger-btn" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <ul>
+      <li><a href="#home" id="mob-home">Home</a></li>
+      <li><a href="#about" id="mob-about">About</a></li>
+      <li><a href="#skills" id="mob-skills">Skills</a></li>
+      <li><a href="#projects" id="mob-projects">Projects</a></li>
+      <li><a href="#experience" id="mob-experience">Experience</a></li>
+      <li><a href="#contact" id="mob-contact">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <div class="hero-badge" id="hero-badge">
+        <span class="badge-dot"></span>
+        Available for Work
+      </div>
+      <h1 class="hero-title">
+        Hi, I'm <br/>
+        <span class="gradient-text typed-text" id="typed-name">Pilli Satyanarayana</span>
+      </h1>
+      <div class="hero-subtitle">
+        <span class="typewriter" id="typewriter-el"></span>
+        <span class="cursor-blink">|</span>
+      </div>
+      <p class="hero-desc">
+        Passionate Full Stack Developer crafting scalable, modern web experiences.
+        I turn ideas into elegant, high-performance applications.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary" id="view-work-btn">
+          View My Work
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="resume.pdf" class="btn btn-outline" id="download-resume-btn" download>
+          Download CV
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7,10 12,15 17,10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item" id="stat-projects">
+          <span class="stat-number" data-target="12">0</span>
+          <span class="stat-label">Projects</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item" id="stat-skills">
+          <span class="stat-number" data-target="8">0</span>
+          <span class="stat-label">Technologies</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item" id="stat-experience">
+          <span class="stat-number" data-target="1">0</span>
+          <span class="stat-label">Year Exp.</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="avatar-container" id="avatar-container">
+        <div class="avatar-glow"></div>
+        <div class="avatar-ring ring-1"></div>
+        <div class="avatar-ring ring-2"></div>
+        <div class="avatar-ring ring-3"></div>
+        <div class="avatar-frame">
+          <div class="avatar-inner">
+            <img src="satya.jpg" alt="Pilli Satyanarayana" style="width:100%;height:100%;object-fit:cover;border-radius:50%;"/>
+          </div>
+        </div>
+        <!-- Floating Tech Icons -->
+        <div class="float-icon fi-1" id="fi-html" title="HTML5">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" width="32" height="32"/>
+        </div>
+        <div class="float-icon fi-2" id="fi-react" title="React">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="32" height="32"/>
+        </div>
+        <div class="float-icon fi-3" id="fi-node" title="Node.js">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" width="32" height="32"/>
+        </div>
+        <div class="float-icon fi-4" id="fi-mongo" title="MongoDB">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="32" height="32"/>
+        </div>
+        <div class="float-icon fi-5" id="fi-js" title="JavaScript">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="32" height="32"/>
+        </div>
+        <div class="float-icon fi-6" id="fi-python" title="Python">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="32" height="32"/>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator" id="scroll-indicator">
+      <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">About Me</span>
+        <h2 class="section-title">My <span class="gradient-text">Story</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-card glass-card" id="about-card">
+          <div class="about-code-block">
+            <div class="code-header">
+              <div class="code-dots">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <span class="code-filename">about.js</span>
+            </div>
+            <pre class="code-content"><code><span class="c-purple">const</span> <span class="c-cyan">developer</span> = {
+  <span class="c-green">name</span>: <span class="c-yellow">"Pilli Satyanarayana"</span>,
+  <span class="c-green">role</span>: <span class="c-yellow">"Full Stack Developer"</span>,
+  <span class="c-green">location</span>: <span class="c-yellow">"India 🇮🇳"</span>,
+  <span class="c-green">education</span>: <span class="c-yellow">"B.Tech CSE"</span>,
+  <span class="c-green">passion</span>: [
+    <span class="c-yellow">"Web Development"</span>,
+    <span class="c-yellow">"Problem Solving"</span>,
+    <span class="c-yellow">"Open Source"</span>
+  ],
+  <span class="c-green">status</span>: <span class="c-yellow">"Intern @ Thiranex"</span>,
+  <span class="c-green">available</span>: <span class="c-purple">true</span>
+};</code></pre>
+          </div>
+        </div>
+        <div class="about-text">
+          <h3 class="about-heading">Crafting Digital Experiences with Passion & Precision</h3>
+          <p class="about-para">
+            I'm a dedicated Full Stack Developer currently interning at <strong>Thiranex</strong>, where I'm gaining hands-on experience building modern web applications. I specialize in creating seamless user experiences backed by robust, scalable server-side solutions.
+          </p>
+          <p class="about-para">
+            My journey started with curiosity about how the web works, and it grew into a deep passion for building things that matter. From interactive frontends to RESTful APIs and database design — I love every layer of the stack.
+          </p>
+          <div class="about-highlights">
+            <div class="highlight-item" id="highlight-1">
+              <div class="highlight-icon">🎓</div>
+              <div>
+                <strong>B.Tech Computer Science</strong>
+                <p>Currently pursuing with focus on software engineering</p>
+              </div>
+            </div>
+            <div class="highlight-item" id="highlight-2">
+              <div class="highlight-icon">🚀</div>
+              <div>
+                <strong>Thiranex Intern</strong>
+                <p>Full Stack Development internship, building real-world apps</p>
+              </div>
+            </div>
+            <div class="highlight-item" id="highlight-3">
+              <div class="highlight-icon">💡</div>
+              <div>
+                <strong>Problem Solver</strong>
+                <p>Loves tackling complex challenges with elegant solutions</p>
+              </div>
+            </div>
+          </div>
+          <div class="about-socials">
+            <a href="https://www.linkedin.com/in/pilli-satyanarayana-33a5a3354" target="_blank" class="social-btn" id="linkedin-btn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              LinkedIn
+            </a>
+            <a href="https://github.com" target="_blank" class="social-btn" id="github-btn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section skills-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I Know</span>
+        <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+      </div>
+      <div class="skills-categories">
+        <div class="skill-category glass-card" id="skill-cat-frontend">
+          <h3 class="skill-cat-title">
+            <span class="cat-icon">🎨</span> Frontend
+          </h3>
+          <div class="skill-list">
+            <div class="skill-item" id="skill-html">
+              <div class="skill-info">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" class="skill-icon-img"/>
+                <span>HTML5</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="95" style="--skill-color: #e34f26"></div></div>
+              <span class="skill-pct">95%</span>
+            </div>
+            <div class="skill-item" id="skill-css">
+              <div class="skill-info">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" class="skill-icon-img"/>
+                <span>CSS3</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="90" style="--skill-color: #264de4"></div></div>
+              <span class="skill-pct">90%</span>
+            </div>
+            <div class="skill-item" id="skill-js">
+              <div class="skill-info">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JS" class="skill-icon-img"/>
+                <span>JavaScript</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="85" style="--skill-color: #f7df1e"></div></div>
+              <span class="skill-pct">85%</span>
+            </div>
+            <div class="skill-item" id="skill-react">
+              <div class="skill-info">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" class="skill-icon-img"/>
+                <span>React.js</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="80" style="--skill-color: #61dafb"></div></div>
+              <span class="skill-pct">80%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category glass-card" id="skill-cat-backend">
+          <h3 class="skill-cat-title">
+            <span class="cat-icon">⚙️</span> Backend
+          </h3>
+          <div class="skill-list">
+            <div class="skill-item" id="skill-node">
+              <div class="skill-info">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" class="skill-icon-img"/>
+                <span>Node.js</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="78" style="--skill-color: #339933"></div></div>
+              <span class="skill-pct">78%</span>
+            </div>
+            <div class="skill-item" id="skill-express">
+              <div class="skill-info">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="Express" class="skill-icon-img" style="filter: invert(1)"/>
+                <span>Express.js</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="75" style="--skill-color: #9b9b9b"></div></div>
+              <span class="skill-pct">75%</span>
+            </div>
+            <div class="skill-item" id="skill-python">
+              <div class="skill-info">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" class="skill-icon-img"/>
+                <span>Python</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="70" style="--skill-color: #3776ab"></div></div>
+              <span class="skill-pct">70%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category glass-card" id="skill-cat-db">
+          <h3 class="skill-cat-title">
+            <span class="cat-icon">🗄️</span> Database & Tools
+          </h3>
+          <div class="skill-list">
+            <div class="skill-item" id="skill-mongo">
+              <div class="skill-info">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" class="skill-icon-img"/>
+                <span>MongoDB</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="75" style="--skill-color: #47a248"></div></div>
+              <span class="skill-pct">75%</span>
+            </div>
+            <div class="skill-item" id="skill-mysql">
+              <div class="skill-info">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" class="skill-icon-img"/>
+                <span>MySQL</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="70" style="--skill-color: #4479a1"></div></div>
+              <span class="skill-pct">70%</span>
+            </div>
+            <div class="skill-item" id="skill-git">
+              <div class="skill-info">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" class="skill-icon-img"/>
+                <span>Git & GitHub</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="85" style="--skill-color: #f05032"></div></div>
+              <span class="skill-pct">85%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tech Badges -->
+      <div class="tech-badges">
+        <span class="tech-badge" id="badge-netlify">Netlify</span>
+        <span class="tech-badge" id="badge-vercel">Vercel</span>
+        <span class="tech-badge" id="badge-heroku">Heroku</span>
+        <span class="tech-badge" id="badge-restapi">REST APIs</span>
+        <span class="tech-badge" id="badge-responsive">Responsive Design</span>
+        <span class="tech-badge" id="badge-figma">Figma</span>
+        <span class="tech-badge" id="badge-vscode">VS Code</span>
+        <span class="tech-badge" id="badge-postman">Postman</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section projects-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I've Built</span>
+        <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+      </div>
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <div class="project-card glass-card" id="project-bookstore">
+          <div class="project-header">
+            <div class="project-icon">📚</div>
+            <div class="project-links">
+              <a href="#" class="project-link" id="proj1-github" title="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+              </a>
+              <a href="#" class="project-link" id="proj1-demo" title="Live Demo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15,3 21,3 21,9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Online Book Store</h3>
+          <p class="project-desc">A full-stack e-commerce platform for books with cart management, user authentication, and order tracking. Features a clean UI with seamless UX.</p>
+          <div class="project-tags">
+            <span class="p-tag">HTML</span>
+            <span class="p-tag">CSS</span>
+            <span class="p-tag">JavaScript</span>
+            <span class="p-tag">Node.js</span>
+            <span class="p-tag">MySQL</span>
+          </div>
+          <div class="project-meta">
+            <span class="p-status p-status-live">● Live</span>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card glass-card featured" id="project-portfolio">
+          <div class="featured-badge">★ Featured</div>
+          <div class="project-header">
+            <div class="project-icon">🌐</div>
+            <div class="project-links">
+              <a href="#" class="project-link" id="proj2-github" title="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+              </a>
+              <a href="#" class="project-link" id="proj2-demo" title="Live Demo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15,3 21,3 21,9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Personal Portfolio Website</h3>
+          <p class="project-desc">A premium, full-stack personal portfolio with dynamic project fetching from a backend API, animated UI, and dark mode. Deployed on Vercel.</p>
+          <div class="project-tags">
+            <span class="p-tag">React.js</span>
+            <span class="p-tag">Express.js</span>
+            <span class="p-tag">MongoDB</span>
+            <span class="p-tag">Vercel</span>
+          </div>
+          <div class="project-meta">
+            <span class="p-status p-status-live">● Live</span>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card glass-card" id="project-task">
+          <div class="project-header">
+            <div class="project-icon">✅</div>
+            <div class="project-links">
+              <a href="#" class="project-link" id="proj3-github" title="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+              </a>
+              <a href="#" class="project-link" id="proj3-demo" title="Live Demo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15,3 21,3 21,9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Task Manager App</h3>
+          <p class="project-desc">A real-time task management application with drag-and-drop functionality, user authentication via JWT, and persistent storage with MongoDB.</p>
+          <div class="project-tags">
+            <span class="p-tag">React.js</span>
+            <span class="p-tag">Node.js</span>
+            <span class="p-tag">MongoDB</span>
+            <span class="p-tag">JWT</span>
+          </div>
+          <div class="project-meta">
+            <span class="p-status p-status-build">🔨 Building</span>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="project-card glass-card" id="project-chat">
+          <div class="project-header">
+            <div class="project-icon">💬</div>
+            <div class="project-links">
+              <a href="#" class="project-link" id="proj4-github" title="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Real-time Chat App</h3>
+          <p class="project-desc">A Socket.io powered chat application supporting multiple rooms, online status indicators, message history, and emoji reactions.</p>
+          <div class="project-tags">
+            <span class="p-tag">Socket.io</span>
+            <span class="p-tag">Node.js</span>
+            <span class="p-tag">Express</span>
+            <span class="p-tag">JavaScript</span>
+          </div>
+          <div class="project-meta">
+            <span class="p-status p-status-build">🔨 Building</span>
+          </div>
+        </div>
+
+      </div>
+      <div class="projects-cta">
+        <a href="https://github.com" target="_blank" class="btn btn-outline" id="see-all-projects-btn">
+          See All Projects on GitHub
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience / Timeline Section -->
+  <section id="experience" class="section experience-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">My Journey</span>
+        <h2 class="section-title">Experience & <span class="gradient-text">Education</span></h2>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item" id="timeline-1">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass-card">
+            <div class="timeline-badge">Work</div>
+            <h3 class="timeline-title">Full Stack Developer Intern</h3>
+            <h4 class="timeline-company">Thiranex</h4>
+            <span class="timeline-date">📅 2026 – Present</span>
+            <p class="timeline-desc">
+              Building full-stack web applications using React.js, Node.js/Express, and MongoDB. Collaborating with cross-functional teams, participating in code reviews, and deploying projects on cloud platforms.
+            </p>
+            <div class="timeline-skills">
+              <span>React</span><span>Node.js</span><span>MongoDB</span><span>Express</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item" id="timeline-2">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass-card">
+            <div class="timeline-badge timeline-badge-edu">Education</div>
+            <h3 class="timeline-title">B.Tech — Computer Science & Engineering</h3>
+            <h4 class="timeline-company">University</h4>
+            <span class="timeline-date">📅 2022 – 2026</span>
+            <p class="timeline-desc">
+              Studying Computer Science with specialization in Software Engineering, Data Structures, Algorithms, Operating Systems, Database Management, and Web Technologies.
+            </p>
+            <div class="timeline-skills">
+              <span>DSA</span><span>DBMS</span><span>OS</span><span>Networking</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item" id="timeline-3">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass-card">
+            <div class="timeline-badge">Achievement</div>
+            <h3 class="timeline-title">Open Source Contributor</h3>
+            <h4 class="timeline-company">GitHub Community</h4>
+            <span class="timeline-date">📅 2025 – Present</span>
+            <p class="timeline-desc">
+              Actively contributing to open source projects, solving issues, and collaborating with developers worldwide. Published personal projects used by other students.
+            </p>
+            <div class="timeline-skills">
+              <span>Git</span><span>Open Source</span><span>Community</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+        <p class="section-subtitle">Have a project in mind? Want to collaborate? Or just want to say hello? My inbox is always open!</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-card glass-card" id="contact-phone-card">
+            <div class="contact-icon">📱</div>
+            <h4>Phone</h4>
+            <a href="tel:+917731946110" id="contact-phone-link">+91 77319 46110</a>
+          </div>
+          <div class="contact-card glass-card" id="contact-email-card">
+            <div class="contact-icon">📧</div>
+            <h4>Email</h4>
+            <a href="mailto:satyannarayanapilli1111@gmail.com" id="contact-email-link">satyannarayanapilli1111@gmail.com</a>
+          </div>
+          <div class="contact-card glass-card" id="contact-linkedin-card">
+            <div class="contact-icon">💼</div>
+            <h4>LinkedIn</h4>
+            <a href="https://www.linkedin.com/in/pilli-satyanarayana-33a5a3354" target="_blank" id="contact-linkedin-link">Pilli Satyanarayana</a>
+          </div>
+          <div class="contact-card glass-card" id="contact-github-card">
+            <div class="contact-icon">🐙</div>
+            <h4>GitHub</h4>
+            <a href="https://github.com" target="_blank" id="contact-github-link">github.com/Satya</a>
+          </div>
+          <div class="contact-card glass-card" id="contact-location-card">
+            <div class="contact-icon">📍</div>
+            <h4>Location</h4>
+            <span>India 🇮🇳</span>
+          </div>
+          <div class="contact-card glass-card" id="contact-whatsapp-card">
+            <div class="contact-icon">💬</div>
+            <h4>WhatsApp</h4>
+            <a href="https://wa.me/917731946110" target="_blank" id="contact-wa-link">+91 77319 46110</a>
+          </div>
+        </div>
+
+        <form class="contact-form glass-card" id="contact-form" onsubmit="handleFormSubmit(event)">
+          <h3 class="form-title">Send a Message</h3>
+          <div class="form-group">
+            <label for="name-input">Your Name</label>
+            <input type="text" id="name-input" name="name" placeholder="John Doe" required autocomplete="name"/>
+          </div>
+          <div class="form-group">
+            <label for="email-input">Your Email</label>
+            <input type="email" id="email-input" name="email" placeholder="john@example.com" required autocomplete="email"/>
+          </div>
+          <div class="form-group">
+            <label for="subject-input">Subject</label>
+            <input type="text" id="subject-input" name="subject" placeholder="Project Collaboration" required/>
+          </div>
+          <div class="form-group">
+            <label for="message-input">Message</label>
+            <textarea id="message-input" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="send-message-btn">
+            Send Message 🚀
+          </button>
+          <p class="form-success" id="form-success">✅ Message sent! I'll get back to you soon.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">
+          <span class="logo-bracket">&lt;</span>PS<span class="logo-bracket">/&gt;</span>
+        </div>
+        <p class="footer-text">
+          Crafted with ❤️ by <strong>Pilli Satyanarayana</strong> · Full Stack Developer
+        </p>
+        <p class="footer-sub">© 2026 All rights reserved.</p>
+        <div class="footer-links">
+          <a href="#home" id="footer-home">Home</a>
+          <a href="#about" id="footer-about">About</a>
+          <a href="#projects" id="footer-projects">Projects</a>
+          <a href="#contact" id="footer-contact">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="back-to-top-btn" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
